@@ -1,0 +1,7 @@
+# 密钥、令牌、上传进度：绝不提交
+secrets/
+state/
+client_secret*.json
+token_*.json
+__pycache__/
+.DS_Store
