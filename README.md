@@ -78,3 +78,6 @@ python3 ytup.py captions  --account mychannel --video-id ID --track en=en.srt
 
 ## 测试
 `python3 -m unittest discover -s tests`（本地假服务器，不联网）
+
+## 许可证
+[MIT](LICENSE)
